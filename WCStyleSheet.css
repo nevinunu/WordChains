@@ -1,0 +1,16 @@
+body {
+    text-align: center;
+    margin-bottom: -15px;
+    padding: 200px;
+}
+form {
+    display: flex;
+    flex-direction: column; /* stack items vertically */
+    align-items: center;    /* center them horizontally */
+    gap: 10px;              /* space between input and button */
+}
+
+form button {
+    display: inline-block;  /* shrink button to fit content */
+    margin-bottom: 100px;   /* optional spacing below */
+}

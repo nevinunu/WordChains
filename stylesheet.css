@@ -1,0 +1,22 @@
+h1 {
+    color:darksalmon;
+}
+h2 {
+    color:lightpink;
+}
+
+p {
+    color:rgb(199, 240, 206);
+}
+ul {
+    color:lightblue;
+}
+.special {
+    color:rgb(255, 106, 223);
+    font-weight: bold;
+}
+hr {
+    border: 2px solid lightblue;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
